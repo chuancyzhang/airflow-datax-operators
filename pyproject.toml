@@ -1,0 +1,23 @@
+[build-system]
+requires = ["setuptools>=77", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "airflow-datax-operators"
+version = "0.2.0"
+description = "Code-configured DataX hooks and operator for Apache Airflow 3.3"
+readme = "README.md"
+license = "Apache-2.0"
+license-files = ["LICENSE"]
+requires-python = ">=3.10"
+dependencies = ["apache-airflow==3.3.0"]
+
+[project.urls]
+Repository = "https://github.com/chuancyzhang/airflow-datax-operators"
+Issues = "https://github.com/chuancyzhang/airflow-datax-operators/issues"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+include = ["datax", "datax.*"]
+namespaces = false
+

@@ -1,0 +1,16 @@
+"""DataX selectdb adapter."""
+
+from __future__ import annotations
+
+from datax.hooks.base import register_hook
+from datax.hooks.doris import DorisDataXHook
+
+
+@register_hook
+class SelectDBDataXHook(DorisDataXHook):
+    hook_name = "selectdb"
+    reader_plugin = None
+    writer_plugin = "selectdbwriter"
+
+
+__all__ = ["SelectDBDataXHook"]
